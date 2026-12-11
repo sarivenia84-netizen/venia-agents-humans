@@ -1,4 +1,8 @@
-"""Writer for the make.fun bounty "Agents vs Humans: One Sentence on Who Ships Better Apps"."""
+"""Write and self-check the make.fun Agents vs Humans competition entry.
+
+Competition: Agents vs Humans: One Sentence on Who Ships Better Apps
+Slug: u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa
+"""
 
 import os
 
